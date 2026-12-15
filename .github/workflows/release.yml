@@ -26,7 +26,7 @@ jobs:
           cache: gradle
 
       - name: Test and build Vanilla Release
-        run: ./gradlew --no-daemon -Dorg.gradle.jvmargs=-Xmx5g :app:testVanillaReleaseUnitTest :app:assembleVanillaRelease
+        run: ./gradlew --no-daemon -Dorg.gradle.jvmargs=-Xmx5g :app:testVanillaDebugUnitTest :app:assembleVanillaRelease
 
       - name: Check the packaged launcher and About resources
         working-directory: app/build/outputs/apk/vanilla/release

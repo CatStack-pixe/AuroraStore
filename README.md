@@ -13,7 +13,7 @@ Download the APK from Releases and verify its SHA-256 against the checksum file.
 Use JDK 21 and Android SDK 37 with the included Gradle wrapper.
 
 ```sh
-./gradlew :app:testVanillaReleaseUnitTest :app:assembleVanillaRelease
+./gradlew :app:testVanillaDebugUnitTest :app:assembleVanillaRelease
 ```
 
 Without a local signing configuration Gradle produces an unsigned APK in `app/build/outputs/apk/vanilla/release/`. Sign your own builds with your own key. The project signing key is never committed or passed to GitHub Actions.

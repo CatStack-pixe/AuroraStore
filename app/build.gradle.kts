@@ -117,7 +117,7 @@ configure<ApplicationExtension> {
         }
     }
 
-    // Share only the fork's branding, never debug code or dependencies.
+    // Package the same branding in both builds without sharing debug code or dependencies.
     sourceSets.getByName("release").res.srcDir("branding/res")
     sourceSets.getByName("debug").res.srcDir("branding/res")
 
