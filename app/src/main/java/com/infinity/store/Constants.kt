@@ -64,7 +64,5 @@ object Constants {
     const val PACKAGE_NAME_APP_GALLERY = "com.huawei.appmarket"
 
     // FLAVOURS
-    const val FLAVOUR_VANILLA = "vanilla"
     const val FLAVOUR_HUAWEI = "huawei"
-    const val FLAVOUR_PRELOAD = "preload"
 }

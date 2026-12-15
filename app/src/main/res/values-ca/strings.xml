@@ -128,7 +128,6 @@
     <string name="device_miui_subtitle">L\'instal·lador de sessions no pot instal·lar aplicacions a causa de les optimitzacions MIUI.</string>
     <string name="device_miui_description">Deshabiliteu les optimitzacions MIUI per permetre les instal·lacions, en cas contrari podeu triar l\'instal·lador root o serveis.</string>
     <string name="device_miui_extra">Opcionalment, podeu triar l\'instal·lador natiu, però no podreu instal·lar APK agrupats (dividits), de manera que l\'elecció és vostra.</string>
-    <string name="dialog_title_self_update">Nova actualització disponible</string>
     <string name="onboarding_welcome_select">Com va\?</string>
     <string name="app_updater_service_notif_text">Habilita la baixada d\'aplicacions en segon pla</string>
     <string name="onboarding_permission_esm">Gestor d\'emmagatzematge extern</string>
@@ -518,8 +517,6 @@
     <string name="pref_notification_categories_desc">Ajusta el so i la importància per a cada tipus de notificació</string>
     <string name="pref_notification_disabled">Les notificacions estan desactivades</string>
     <string name="pref_notification_disabled_desc">Clica per activar les notificacions de la Botiga Aurora</string>
-    <string name="updates_self_header">Actualització automàtica</string>
-    <string name="updates_self_desc">Una nova versió d\'Aurora Store disponible</string>
     <string name="updates_incompatible_header">Actualitzacions incompatibles</string>
     <string name="updates_incompatible_desc">Aquestes actualitzacions de l\'aplicació del sistema no es poden instal·lar en aquest sistema operatiu</string>
     <string name="updates_approval_header">Aquestes actualitzacions requereixen aprovació</string>

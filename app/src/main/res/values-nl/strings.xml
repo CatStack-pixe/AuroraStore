@@ -92,7 +92,6 @@
     <string name="onboarding_title_installer">Installatiemethode</string>
     <string name="onboarding_permission_select">Aurora Store vereist de volgende toestemmingen</string>
     <string name="dialog_desc_native_split">Je kunt geen gebundelde (gesplitste) applicaties installeren met oorspronkelijke installatiemethode. Verander de installatiemethode naar Sessie, Service of Root.</string>
-    <string name="dialog_title_self_update">Nieuwe update beschikbaar</string>
     <string name="device_miui_extra">Optioneel kun je kiezen voor de oorspronkelijke installatiemethode maar dan kun je geen gebundelde (gesplitste) APK\'s installeren.</string>
     <string name="device_miui_description">Schakel alsjeblieft MIUI optimalisatie uit voor het accepteren van installaties, kies anders Root of Service-installatie.</string>
     <string name="device_miui_subtitle">Sessie-installatiemethode kan geen apps installeren door MIUI optimalisaties.</string>
@@ -525,8 +524,6 @@
     <string name="pref_notification_progress_desc">Toon gedetailleerde voortgang tijdens het installeren en bijwerken van apps. Indien uitgeschakeld, zorgt één stille melding ervoor dat installaties op de achtergrond blijven draaien.</string>
     <string name="pref_notification_categories_desc">Geluid en prioriteit aanpassen voor elk type melding</string>
     <string name="pref_notification_disabled_desc">Tik om meldingen voor Aurora Store in te schakelen</string>
-    <string name="updates_self_header">Zelfinstallatie</string>
-    <string name="updates_self_desc">Er is een nieuwere versie van Aurora Store beschikbaar</string>
     <string name="account_set_default">Als standaard instellen</string>
     <string name="account_default">Standaard</string>
     <string name="account_remove">Verwijderen</string>

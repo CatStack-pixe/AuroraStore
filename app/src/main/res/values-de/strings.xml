@@ -92,7 +92,6 @@
     <string name="onboarding_title_welcome">Willkommen</string>
     <string name="onboarding_title_permissions">Berechtigungen</string>
     <string name="onboarding_permission_select">Bitte die erforderlichen Berechtigungen erteilen</string>
-    <string name="dialog_title_self_update">Neues Update verfügbar</string>
     <string name="device_miui_extra">Optional kann die systemeigene Installationsmethode ausgewählt werden, jedoch können dann keine gebündelten/geteilten (Split-)APK-Dateien installiert werden.</string>
     <string name="device_miui_description">Um Installationen zu ermöglichen, bitte die MIUI-Optimierungen deaktivieren oder die Root- oder Services-Installationsmethode auswählen.</string>
     <string name="device_miui_subtitle">Die Sitzungsinstallation kann aufgrund von MIUI-Optimierungen keine Apps installieren.</string>
@@ -515,8 +514,6 @@
     <string name="pref_notification_categories_desc">Ton und Priorität für jede Benachrichtigungsart anpassen</string>
     <string name="pref_notification_disabled">Benachrichtigungen sind deaktiviert</string>
     <string name="pref_notification_disabled_desc">Tippe, um Benachrichtigungen für Aurora Store zu aktivieren</string>
-    <string name="updates_self_header">Auto-Update</string>
-    <string name="updates_self_desc">Es ist eine neuere Version von Aurora Store verfügbar</string>
     <string name="status_installing">Wird installiert</string>
     <string name="status_installed">Installiert</string>
     <plurals name="notification_installed_summary">

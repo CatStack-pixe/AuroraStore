@@ -164,7 +164,6 @@
     <string name="onboarding_permission_esa">Accès à la mémoire externe</string>
     <string name="onboarding_title_permissions">Autorisations</string>
     <string name="onboarding_permission_select">Aurora Store a besoin des autorisations suivantes</string>
-    <string name="dialog_title_self_update">Une nouvelle mise à jour est proposée</string>
     <string name="installer_service_misconfigured">Commencez par configurer Aurora Services et attribuez toutes les autorisations.</string>
     <string name="installer_service_unavailable">Installez Aurora Services 1.0.9 ou une version ultérieure, ou modifiez le programme d\'installation.</string>
     <string name="installer_service_available">Aurora Services est disponible et prêt à être installé.</string>
@@ -515,8 +514,6 @@
     <string name="pref_notification_categories_desc">Choisir le son et la priorité pour chaque type de notification</string>
     <string name="pref_notification_disabled">Les notifications sont désactivées</string>
     <string name="pref_notification_disabled_desc">Appuyez pour activer les notifications pour Aurora Store</string>
-    <string name="updates_self_header">Mise à jour automatique</string>
-    <string name="updates_self_desc">Une nouvelle version de Aurora Store est disponible</string>
     <string name="status_installing">Installation</string>
     <string name="status_installed">Installé</string>
     <plurals name="notification_installed_summary">

@@ -25,7 +25,6 @@
     <string name="installer_status_failure_session">Nepodarilo sa vytvoriť reláciu</string>
     <string name="device_miui_description">Prosím zakážte optimalizáciu MIUI, aby ste umožnili inštalácie, v opačnom prípade si môžete vybrať inštalačný program Root alebo Services.</string>
     <string name="device_miui_extra">Voliteľne si môžete vybrať natívny inštalátor, ale potom nemôžete nainštalovať pribalené (rozdelené) súbory APK, takže výber je na vás.</string>
-    <string name="dialog_title_self_update">K dispozícii je nová aktualizácia</string>
     <string name="device_miui_title">Rozpoznané MIUI!</string>
     <string name="device_miui_subtitle">Inštalátor relácie nemôže nainštalovať aplikácie kvôli optimalizácii MIUI.</string>
     <string name="dialog_desc_native_split">Prostredníctvom natívneho inštalátora nemôžete nainštalovať pribalené (rozdelené) aplikácie. Zmeňte inštalačný program na Reláciu, Služby alebo Root.</string>
@@ -479,8 +478,6 @@
     <string name="pref_notification_categories_desc">Nastaviť zvuk a dôležitosť pre každý typ upozornenia</string>
     <string name="pref_notification_disabled">Oznámenia sú vypnuté</string>
     <string name="pref_notification_disabled_desc">Kliknutím povolíte upozornenia pre Aurora Store</string>
-    <string name="updates_self_header">Automatická aktualizácia</string>
-    <string name="updates_self_desc">Je k dispozícii novšia verzia Aurora Store</string>
     <string name="updates_incompatible_header">Nekompatibilné aktualizácie</string>
     <string name="updates_incompatible_desc">Tieto aktualizácie systémových aplikácií nie je možné nainštalovať v tomto operačnom systéme</string>
     <string name="updates_approval_header">Aktualizácie, ktoré si vyžadujú schválenie</string>

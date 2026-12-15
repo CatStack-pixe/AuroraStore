@@ -58,7 +58,6 @@
     <string name="onboarding_title_permissions">Permisos</string>
     <string name="onboarding_title_installer">Instalador</string>
     <string name="onboarding_permission_select">Aurora Store requiere los siguientes permisos</string>
-    <string name="dialog_title_self_update">Nueva actualización disponible</string>
     <string name="device_miui_extra">Opcionalmente puedes elegir el instalador nativo, pero entonces no podrás instalar los APKs empaquetados (divididos), así que la elección es tuya.</string>
     <string name="device_miui_description">Por favor, desactiva las optimizaciones de MIUI para permitir las instalaciones, de lo contrario puedes elegir el instalador Root o Servicios.</string>
     <string name="device_miui_subtitle">La sesión de instalación no puede instalar aplicaciones debido a las optimizaciones de MIUI.</string>
@@ -515,8 +514,6 @@
     <string name="pref_notification_categories_desc">Ajustar el sonido y la importancia de cada tipo de notificación</string>
     <string name="pref_notification_disabled">Las notificaciones están desactivadas</string>
     <string name="pref_notification_disabled_desc">Toca para activar las notificaciones de Aurora Store</string>
-    <string name="updates_self_header">Autoactualización</string>
-    <string name="updates_self_desc">Hay una compilación más reciente de Aurora Store disponible</string>
     <string name="status_installing">Instalando</string>
     <string name="status_installed">Instalada</string>
     <plurals name="notification_installed_summary">

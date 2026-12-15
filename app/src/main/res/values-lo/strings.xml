@@ -149,7 +149,6 @@
     <string name="device_miui_subtitle">ຕົວຕິດຕັ້ງແບບ Session ບໍ່ສາມາດຕິດຕັ້ງແອັບໄດ້ ເນື່ອງຈາກການປັບແຕ່ງຂອງ MIUI.</string>
     <string name="device_miui_description">ກະລຸນາປິດການເພີ່ມປະສິດທິພາບຂອງ MIUI ເພື່ອໃຫ້ສາມາດຕິດຕັ້ງໄດ້, ຫຼື ເລືອກໃຊ້ຕົວຕິດຕັ້ງແບບ Root ຫຼື Services ແທນ.</string>
     <string name="device_miui_extra">ທ່ານສາມາດເລືອກຕົວຕິດຕັ້ງແບບ Native ໄດ້, ແຕ່ຈະບໍ່ສາມາດຕິດຕັ້ງແອັບແບບແຍກໄຟລ໌ (split APKs) ໄດ້.</string>
-    <string name="dialog_title_self_update">ມີອັບເດດໃໝ່</string>
     <string name="dialog_desc_native_split">ທ່ານບໍ່ສາມາດຕິດຕັ້ງແອັບແບບແຍກໄຟລ໌ (split) ຜ່ານ Native Installer ໄດ້. ກະລຸນາປ່ຽນເປັນ Session, Services ຫຼື Root.</string>
     <string name="notification_channel_export">ການແຈ້ງເຕືອນການສົ່ງອອກແອັບ</string>
     <string name="notification_channel_install">ການແຈ້ງເຕືອນການຕິດຕັ້ງ</string>
@@ -519,8 +518,6 @@
     <string name="pref_notification_categories_desc">ປັບແຕ່ງສຽງ ແລະ ຄວາມສຳຄັນສຳລັບການແຈ້ງເຕືອນແຕ່ລະປະເພດ</string>
     <string name="pref_notification_disabled">ການແຈ້ງເຕືອນຖືກປິດໄວ້</string>
     <string name="pref_notification_disabled_desc">ແຕະເພື່ອເປີດການແຈ້ງເຕືອນສຳລັບ Aurora Store</string>
-    <string name="updates_self_header">ອັບເດດຕົວເອງ</string>
-    <string name="updates_self_desc">ມີເວີຊັນໃໝ່ຂອງ Aurora Store ພ້ອມໃຫ້ໃຊ້ງານແລ້ວ</string>
     <string name="updates_incompatible_header">ການອັບເດດທີ່ເຂົ້າກັນບໍ່ໄດ້</string>
     <string name="updates_incompatible_desc">ການອັບເດດແອັບລະບົບເຫຼົ່ານີ້ບໍ່ສາມາດຕິດຕັ້ງໃນ OS ນີ້ໄດ້</string>
     <string name="updates_approval_header">ການອັບເດດທີ່ຕ້ອງໄດ້ຮັບການອະນຸມັດ</string>

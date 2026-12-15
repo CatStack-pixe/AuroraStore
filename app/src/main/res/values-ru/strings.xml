@@ -165,7 +165,6 @@
     <string name="onboarding_title_permissions">Разрешения</string>
     <string name="onboarding_title_installer">Установщик</string>
     <string name="onboarding_permission_select">Aurora Store требует следующих разрешений</string>
-    <string name="dialog_title_self_update">Доступно обновление</string>
     <string name="device_miui_extra">При желании вы можете выбрать системный установщик, но тогда вы не сможете устанавливать split APK, поэтому выбор за вами.</string>
     <string name="device_miui_description">Отключите оптимизацию MIUI, чтобы разрешить установку. В ином случае вы можете выбрать root-установщик или сервисы Aurora.</string>
     <string name="device_miui_subtitle">Установщик сеанса не может устанавливать приложения из-за оптимизации MIUI.</string>
@@ -478,8 +477,6 @@
     <string name="pref_notification_categories_desc">Настроить звук и важность для каждого вида уведомления</string>
     <string name="pref_notification_disabled">Уведомления отключены</string>
     <string name="pref_notification_disabled_desc">Нажмите, чтобы включить уведомления для Aurora Store</string>
-    <string name="updates_self_header">Само-обновление</string>
-    <string name="updates_self_desc">Доступна новая сборка Aurora Store</string>
     <string name="updates_incompatible_header">Несовместимые обновления</string>
     <string name="updates_incompatible_desc">Данные обновления системных приложений не могут быть установлены на этой ОС</string>
     <string name="updates_approval_header">Обновления требуют подтверждения</string>

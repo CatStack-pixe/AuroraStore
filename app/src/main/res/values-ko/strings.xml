@@ -117,7 +117,6 @@
     <string name="menu_license">라이선스</string>
     <string name="device_miui_title">MIUI 감지됨!</string>
     <string name="device_miui_subtitle">MIUI 최적화로 인해 세션 설치 프로그램이 앱을 설치할 수 없습니다.</string>
-    <string name="dialog_title_self_update">새 업데이트 있음</string>
     <string name="device_miui_extra">혹은 기본 설치 프로그램을 선택할 수 있지만 번들(분할) APK를 설치할 수 없으며, 선택은 귀하의 몫입니다.</string>
     <string name="dialog_desc_native_split">번들(분할) 앱은 기본 설치 프로그램을 통해 설치할 수 없습니다. 설치 프로그램을 세션, 서비스 또는 루트로 변경하세요.</string>
     <string name="onboarding_permission_select">Aurora Store는 다음 권한을 필요로 합니다</string>
@@ -480,8 +479,6 @@
     <string name="notification_group_alerts">경고</string>
     <string name="pref_notification_disabled">알림 꺼짐</string>
     <string name="pref_notification_disabled_desc">눌러서 Aurora Store의 알림을 켜세요</string>
-    <string name="updates_self_header">자체 업데이트</string>
-    <string name="updates_self_desc">Aurora Store의 새 빌드를 이용할 수 있습니다</string>
     <string name="updates_incompatible_header">미호환 업데이트</string>
     <string name="updates_incompatible_desc">이 운영 체제에는 해당 시스템 업데이트를 설치할 수 없습니다</string>
     <string name="pref_updates_check_frequency_3h">3시간마다</string>

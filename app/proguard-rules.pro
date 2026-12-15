@@ -102,8 +102,6 @@
 -keep,allowobfuscation interface <1>
 
 -keepclassmembers enum * { *; }
--keep class  com.infinity.store.view.ui.preferences.**
--dontwarn  com.infinity.store.view.ui.preferences.**
 
 -keepclassmembers class * {
     private <fields>;

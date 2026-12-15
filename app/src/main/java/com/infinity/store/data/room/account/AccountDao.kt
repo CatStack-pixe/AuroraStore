@@ -34,9 +34,6 @@ interface AccountDao {
     @Query("SELECT * FROM account WHERE isDefault = 1 LIMIT 1")
     suspend fun getDefault(): Account?
 
-    @Query("SELECT * FROM account WHERE isDefault = 1 LIMIT 1")
-    fun observeDefault(): Flow<Account?>
-
     @Query("SELECT COUNT(*) FROM account WHERE type = :type")
     suspend fun countByType(type: AccountType): Int
 

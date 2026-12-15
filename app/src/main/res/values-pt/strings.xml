@@ -87,7 +87,6 @@
     <string name="onboarding_title_permissions">Permissões</string>
     <string name="onboarding_title_installer">Instalador</string>
     <string name="onboarding_permission_select">Aurora Store requer as seguintes permissões</string>
-    <string name="dialog_title_self_update">Nova atualização disponível</string>
     <string name="device_miui_extra">Opcionalmente, poderá escolher o instalador nativo, mas este não permite instalar conjuntos de APKs.</string>
     <string name="device_miui_description">Desative as otimizações MIUI para permitir instalações. Caso contrário, escolha os instaladores root ou de serviço.</string>
     <string name="device_miui_title">MIUI detetado!</string>
@@ -551,8 +550,6 @@
     <string name="pref_notification_categories_desc">Defina som e importância para cada tipo de notificação</string>
     <string name="pref_notification_disabled">Notificações estão desativadas</string>
     <string name="pref_notification_disabled_desc">Toque para ativar notificações para a Aurora Store</string>
-    <string name="updates_self_header">Autoatualizar</string>
-    <string name="updates_self_desc">Uma nova compilação da Aurora Store está disponível</string>
     <string name="pref_ui_dynamic_color">Cores dinâmicas</string>
     <string name="pref_ui_dynamic_color_desc">Usar cores do seu plano de fundo. Desative para usar a paleta de cores da marca da Aurora.</string>
     <string name="toast_fav_install_enqueued">A instalar %1$d apps</string>

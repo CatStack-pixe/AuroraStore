@@ -78,7 +78,6 @@
     <string name="device_miui_subtitle">Усталёўшчык сеанса не можа ўсталёўваць праграмы з прычыны аптымізацыі MIUI.</string>
     <string name="device_miui_description">Адключыце аптымізатар MIUI аптымізатар, каб дазволіць усталяванні. У адваротным выпадку скарыстайцеся функцыяй суперкарыстальніка або сэрвісамі Aurora.</string>
     <string name="onboarding_title_installer">Усталёўшчык</string>
-    <string name="dialog_title_self_update">Даступна новае абнаўленне</string>
     <string name="dialog_desc_native_split">Пакетныя праграмы (.apks) немагчыма ўсталяваць сістэмным усталёўшчыкам. Змяніце спосаб усталявання на сеансавы, сэрвісны або суперкарыстальнік.</string>
     <string name="onboarding_permission_select">Aurora Store запытвае наступныя дазволы</string>
     <string name="onboarding_welcome_select">Як справы?</string>

@@ -101,7 +101,6 @@
     <string name="account_login_using">විකල්පයකින් පිවිසෙන්න</string>
     <string name="toast_apk_blacklisted">කළු ලේඛනගතයි</string>
     <string name="title_blacklist_manager">කළු ලේඛන කළමනාකරු</string>
-    <string name="dialog_title_self_update">නව යාවත්කාලයක් ඇත</string>
     <string name="title_games">ක්‍රීඩා</string>
     <string name="title_apps_games">මාගේ යෙදුම් සහ ක්‍රීඩා</string>
     <string name="pref_install_mode_title">ස්ථාපන ක්‍රමය</string>

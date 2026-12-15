@@ -138,7 +138,6 @@
     <string name="menu_terms">Xidmət Şərtləri</string>
     <string name="device_miui_title">MIUI aşkar edildi!</string>
     <string name="device_miui_description">Quraşdırmalara icazə vermək üçün MIUI optimallaşmasın bağla, əks halda Root və ya Xidmətlər quraşdırıcısın seçə bilərsiniz.</string>
-    <string name="dialog_title_self_update">Yeni yeniləmə mövcuddur</string>
     <string name="dialog_desc_native_split">Yerli quraşdırıcı vasitəsilə birləşmiş (ayrı) tətbiqləri quraşdıra bilməzsiniz. Quraşdırıcınızı Hesab, Xidmətlər və ya Root-a dəyişdirin.</string>
     <string name="onboarding_permission_select">Aurora Store aşağıdakı icazələri tələb edir</string>
     <string name="onboarding_title_welcome">Xoş Gəldiniz</string>
@@ -499,8 +498,6 @@
     <string name="pref_notification_categories_desc">Hər bir bildiriş növü üçün səsi və əhəmiyyətini tənzimləyin</string>
     <string name="pref_notification_disabled">Bildirişlər deaktiv edilib</string>
     <string name="pref_notification_disabled_desc">Aurora Mağazası üçün bildirişləri aktivləşdirmək üçün toxunun</string>
-    <string name="updates_self_header">Özünü yeniləmə</string>
-    <string name="updates_self_desc">Aurora Mağazasının daha yeni versiyası mövcuddur</string>
     <string name="updates_incompatible_header">Uyğun olmayan yeniləmələr</string>
     <string name="updates_incompatible_desc">Bu sistem tətbiq yeniləmələri bu ƏS-də quraşdırıla bilməz</string>
     <string name="updates_approval_header">Təsdiq tələb edən yeniləmələr</string>

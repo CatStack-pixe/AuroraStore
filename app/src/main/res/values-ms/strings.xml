@@ -161,7 +161,6 @@
     <string name="device_miui_subtitle">Pemasang sesi tidak dapat memasang apl disebabkan oleh pengoptimuman MIUI.</string>
     <string name="device_miui_description">Sila matikan pengoptimuman MIUI untuk membenarkan pemasangan, atau anda boleh memilih pemasang Root atau Services.</string>
     <string name="device_miui_extra">Sebagai pilihan, anda boleh memilih pemasang lalai (Native), tetapi anda tidak akan dapat memasang berkas APK (split), jadi pilihan di tangan anda.</string>
-    <string name="dialog_title_self_update">Kemas kini baru tersedia</string>
     <string name="dialog_desc_native_split">Anda tidak boleh memasang apl berkas (split) melalui pemasang lalai (Native). Tukar pemasang anda kepada Sesi (Session), Services atau Root.</string>
     <string name="notification_channel_alerts">Ralat &amp; amaran</string>
     <string name="notification_group_activity">Muat turun &amp; kemas kini</string>
@@ -288,8 +287,6 @@
     <string name="app_updater_service_notif_title">Muat turun apl latar belakang</string>
     <string name="update_available">Kemas kini tersedia</string>
     <string name="updates_available">Kemas kini tersedia</string>
-    <string name="updates_self_header">Kemas kini kendiri</string>
-    <string name="updates_self_desc">Binaan baharu Aurora Store tersedia</string>
     <string name="updates_incompatible_header">Kemas kini tidak serasi</string>
     <string name="updates_incompatible_desc">Kemas kini aplikasi sistem ini tidak boleh dipasang pada OS ini</string>
     <string name="updates_approval_header">Kemas kini yang memerlukan pengesahan</string>

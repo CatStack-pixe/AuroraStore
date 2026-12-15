@@ -85,7 +85,6 @@
     <string name="installer_status_failure_invalid">Nederīgs vai bojāts APK</string>
     <string name="installer_status_failure_storage">Nepietiek atmiņas</string>
     <string name="installer_status_success">Sekmīgi uzstādīta</string>
-    <string name="dialog_title_self_update">Pieejams jauns atjauninājums</string>
     <string name="onboarding_title_installer">Uzstādītājs</string>
     <string name="onboarding_title_permissions">Atļaujas</string>
     <string name="onboarding_title_welcome">Laipni lūdzam</string>
@@ -601,8 +600,6 @@
     <string name="google_login_timeout">Google neatbildēja laicīgi. Lūgums pieteikties vēlreiz.</string>
     <string name="toast_spoof_import_invalid">Nederīga ierīces konfigurācija, trūkstoši vai izkropļoti lauki</string>
     <string name="toast_spoof_device_invalid">Ieslēgtā ierīces atdarināšana ir nederīga, atjaunots noklusējums</string>
-    <string name="updates_self_header">Pašatjaunināšanās</string>
-    <string name="updates_self_desc">Ir pieejams jaunāks Aurora Store būvējums</string>
     <string name="updates_incompatible_desc">Šos sistēmas lietotnes atjauninājumus šajā operētājsistēmā nevar uzstādīt</string>
     <string name="updates_approval_header">Atjauninājumi, kuriem ir nepieciešama apstiprināšana</string>
     <string name="updates_approval_desc">Šīs lietotnes neuzstādīja Aurora. To atjaunināšana rāda uzvedni lietotņu atjaunināšanas īpašumtiesību pārņemšanai.</string>

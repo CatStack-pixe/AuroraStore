@@ -132,7 +132,6 @@
     <string name="onboarding_welcome_select">Jak się masz\?</string>
     <string name="onboarding_title_welcome">Witamy</string>
     <string name="onboarding_title_installer">Instalator</string>
-    <string name="dialog_title_self_update">Dostępna jest nowa aktualizacja</string>
     <string name="device_miui_subtitle">Instalator sesji nie może zainstalować aplikacji z powodu Optymalizacji MIUI.</string>
     <string name="device_miui_title">Wykryto MIUI!</string>
     <string name="menu_terms">Warunki świadczenia usługi</string>
@@ -507,13 +506,11 @@
     <string name="app_lock_no_credential">Najpierw skonfiguruj blokadę ekranu (PIN, wzór, hasło lub dane biometryczne) na swoim urządzeniu.</string>
     <string name="notification_channel_alerts">Błędy i alerty</string>
     <string name="notification_group_alerts">Alerty</string>
-    <string name="updates_self_desc">Dostępna jest nowsza wersja Aurora Store</string>
     <string name="title_notifications">Powiadomienia</string>
     <string name="pref_notification_progress">Pokaż postęp pobierania</string>
     <string name="pref_notification_categories">Kategorie</string>
     <string name="pref_notification_disabled">Powiadomienia są wyłączone</string>
     <string name="pref_notification_disabled_desc">Dotknij tutaj, aby włączyć powiadomienia dla Aurora Store</string>
-    <string name="updates_self_header">Samoaktualizacja</string>
     <string name="status_installing">Instalowanie</string>
     <string name="status_installed">Zainstalowano</string>
     <plurals name="notification_installed_summary">

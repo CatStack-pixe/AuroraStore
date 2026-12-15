@@ -125,7 +125,6 @@
     <string name="onboarding_permission_select">Aurora Store 需要以下權限</string>
     <string name="dialog_desc_native_split">你無法透過原生安裝器安裝捆包（分裂的）應用程式。請將你的安裝方式改成階段、Aurora 服務或 Root。</string>
     <string name="device_miui_subtitle">由於 MIUI 最佳化，階段安裝器無法安裝應用程式。</string>
-    <string name="dialog_title_self_update">有更新可用</string>
     <string name="device_miui_extra">另外你可以選原生安裝器，但如此你就無法安裝分裂的 APK 了，所以由你決定。</string>
     <string name="device_miui_description">請禁用 MIUI 最佳化以允許安裝，另外你可以選 Root 或者 Aurora 服務安裝器。</string>
     <string name="device_miui_title">偵測到 MIUI！</string>
@@ -514,8 +513,6 @@
     <string name="pref_notification_categories_desc">針對每種通知類型調整聲音大小和重要性</string>
     <string name="pref_notification_disabled">通知已被關閉</string>
     <string name="pref_notification_disabled_desc">點擊即可啟用 Aurora Store 的通知</string>
-    <string name="updates_self_header">自更新</string>
-    <string name="updates_self_desc">新版本 Aurora Store 可用</string>
     <string name="updates_incompatible_header">不相容的更新</string>
     <string name="updates_incompatible_desc">這些系統應用程式更新無法安裝在此作業系統上</string>
     <string name="updates_approval_header">需要批准更新</string>

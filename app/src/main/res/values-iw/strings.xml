@@ -59,7 +59,6 @@
     <string name="action_grant">הענקה</string>
     <string name="menu_terms">תנאי השימוש</string>
     <string name="download_eta_calculating">מתבצע חישוב</string>
-    <string name="dialog_title_self_update">עדכון חדש זמין</string>
     <string name="title_updates">עדכונים</string>
     <string name="details_no_updates">אין עדכונים זמינים</string>
     <string name="tab_top_charts">היישומים המובילים</string>

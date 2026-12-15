@@ -192,7 +192,6 @@
     <string name="device_miui_title">¡Detectóse MIUI!</string>
     <string name="device_miui_subtitle">L\'instalador de la sesión nun pue instalar aplicaciones pola mor de les optimizaciones de MIUI.</string>
     <string name="device_miui_description">Desactiva les optimizaciones de MIUI pa permitir la instalación d\'aplicaciones. Si non, pues escoyer l\'instalador de superusuariu o\'l de los servicios d\'Aurora.</string>
-    <string name="dialog_title_self_update">Hai un anovamientu</string>
     <string name="dialog_desc_native_split">You can not install bundled(split) apps via Native Installer. Change your installer to Session, Services or Root.</string>
     <string name="onboarding_title_welcome">Acoyida</string>
     <string name="insecure_anonymous_apply">Asegúrate de que vuelves aniciar la sesión y reanicies l\'aplicación p\'aplicar los cambeos.</string>

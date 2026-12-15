@@ -77,7 +77,6 @@
     <string name="onboarding_title_permissions">Oprávnění</string>
     <string name="onboarding_title_installer">Instalátor</string>
     <string name="onboarding_permission_select">Obchod Aurora vyžaduje následující oprávnění</string>
-    <string name="dialog_title_self_update">Byla nalezena nová aktualizace</string>
     <string name="device_miui_extra">Volitelně můžete zvolit Nativní instalátor, pak ale nebude možné instalovat skupiny APK, takže výběr je na vás.</string>
     <string name="device_miui_description">Pro povolení instalací, deaktivujte optimalizaci MIUI, v opačném případě si můžete vybrat mezi Root instalátor nebo Services instalátor.</string>
     <string name="device_miui_subtitle">Relační instalátor nelze použít z důvodu optimalizací MIUI.</string>
@@ -515,8 +514,6 @@
     <string name="pref_notification_categories_desc">Úprava zvuku a důležitosti pro každý druh oznámení</string>
     <string name="pref_notification_disabled">Oznámení jsou vypnuta</string>
     <string name="pref_notification_disabled_desc">Klepněte pro zapnutí oznámení z Obchodu Aurora</string>
-    <string name="updates_self_header">Vlastní aktualizace</string>
-    <string name="updates_self_desc">Je dostupné nové sestavení Obchodu Aurora</string>
     <string name="status_installing">Instalace</string>
     <string name="status_installed">Nainstalováno</string>
     <plurals name="notification_installed_summary">

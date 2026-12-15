@@ -126,7 +126,6 @@
     <string name="menu_terms">Kasutustingimused</string>
     <string name="device_miui_title">Tuvastati MIUI!</string>
     <string name="device_miui_subtitle">Seansipaigaldaja ei saa MIUI optimeerimiste tõttu rakendusi paigaldada.</string>
-    <string name="dialog_title_self_update">Saadaval on uuendus</string>
     <string name="notification_channel_downloads">Allalaadimiste teavitused</string>
     <string name="notification_channel_install">Paigalduse teavitused</string>
     <string name="onboarding_permission_select">Aurora rakendustepood eeldab järgmiste lubade olemasolu</string>
@@ -523,8 +522,6 @@
     <string name="pref_notification_categories_desc">Seadista erinevate teavituste helimärguannet ja olulisust</string>
     <string name="pref_notification_disabled">Teavitused on lülitatud välja</string>
     <string name="pref_notification_disabled_desc">Klõpsa Aurora rakendustepoe teavituste sisselülitamiseks</string>
-    <string name="updates_self_header">Eneseuuendused</string>
-    <string name="updates_self_desc">Saadaval on Aurora rakendustepoe uus versioon</string>
     <string name="status_installing">Paigaldan</string>
     <string name="status_installed">Paigaldatud</string>
     <string name="action_buy">Osta teenusest %1$s</string>

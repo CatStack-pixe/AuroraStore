@@ -200,7 +200,6 @@
     <string name="device_miui_subtitle">Ang session installer ay hindi pinayagan na maka install ng apps dahil sa MIUI Optimizations.</string>
     <string name="device_miui_description">Patayin ang MIUI optimizations upang maka-install, o kung hindi, pwede mo gamitin ang Root o Services installer.</string>
     <string name="device_miui_extra">Opsyonal na maaring magamit ang Native installer, ngunit hindi mo pwede ma-install ang mga bundled (split) APKs, kaya ang opsyon ay nasa iyo.</string>
-    <string name="dialog_title_self_update">Meron bagong update</string>
     <string name="dialog_desc_native_split">Hindi mo pwede ma-install ang bundled (split) na apps gamit ng Native Installer. Ibahin ang iyong installer sa Session, Services o Root.</string>
     <string name="notification_channel_alerts">Mga error o alerto</string>
     <string name="notification_group_activity">Mga downloads at bagong updates</string>
@@ -334,8 +333,6 @@
     <string name="app_updater_service_notif_text">Binubuksan ang background na pag app download</string>
     <string name="update_available">Merong bagong update</string>
     <string name="updates_available">Merong mga bagong update</string>
-    <string name="updates_self_header">Sariling pag-update</string>
-    <string name="updates_self_desc">May bagong build ang Aurora Store</string>
     <string name="updates_incompatible_header">Hindi compatible na mga update</string>
     <string name="updates_incompatible_desc">Ang mga updates ng system app ay hindi ma-install sa OS na iyong ginagamit</string>
     <string name="updates_approval_header">Mga update na kailangan ng pagpayag</string>

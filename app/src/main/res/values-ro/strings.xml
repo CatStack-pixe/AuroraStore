@@ -38,7 +38,6 @@
     <string name="device_miui_subtitle">Programul de instalare a sesiunii nu poate instala aplicații din cauza optimizărilor MIUI.</string>
     <string name="device_miui_description">Dezactivează optimizările MIUI pentru a permite instalările, altfel poți alege programul de instalare Root sau Servicii.</string>
     <string name="device_miui_extra">Opțional, poți alege programul de instalare nativ, dar apoi nu vei putea instala APK-uri incluse (împărțite), astfel alegerea este a ta.</string>
-    <string name="dialog_title_self_update">Nouă actualizare disponibilă</string>
     <string name="dialog_desc_native_split">Nu poți instala aplicații incluse (divizate) prin intermediul programului de instalare nativ. Schimbă programul de instalare la Sesiune, Servicii sau Root.</string>
     <string name="onboarding_welcome_select">Ce mai faci\?</string>
     <string name="onboarding_permission_esa">Acces la stocare</string>
@@ -478,8 +477,6 @@
     <string name="pref_notification_categories_desc">Reglează sunetul și importanța fiecărui tip de notificare</string>
     <string name="pref_notification_disabled">Notificările sunt dezactivate</string>
     <string name="pref_notification_disabled_desc">Atinge pentru a activa notificările pentru Magazinul Aurora</string>
-    <string name="updates_self_header">Auto-actualizare</string>
-    <string name="updates_self_desc">Este disponibilă o versiune mai nouă a Aurora Store</string>
     <string name="updates_incompatible_header">Actualizări incompatibile</string>
     <string name="updates_incompatible_desc">Aceste actualizări ale aplicației de sistem nu pot fi instalate pe acest sistem de operare</string>
     <string name="updates_approval_header">Actualizările necesită aprobare</string>

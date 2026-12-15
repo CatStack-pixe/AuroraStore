@@ -8,6 +8,10 @@ Aurora Store is an independent Android client for searching Google Play, downloa
 
 Download the APK from Releases and verify its SHA-256 against the checksum file. Android 6.0 or later is required. The unsigned Actions artifact is an intermediate build for the maintainer.
 
+The SHA-256 fingerprint of the **signing certificate** for this distribution is
+`212847d613730b14049123c6f2f7fff432c13a7d4c4dc8791d8ec0ef039892bb`.
+Check it with `apksigner verify --print-certs`. The APK file checksum changes with each release.
+
 ## Build
 
 Use JDK 21 and Android SDK 37 with the included Gradle wrapper.

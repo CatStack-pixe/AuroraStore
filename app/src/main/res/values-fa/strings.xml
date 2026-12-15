@@ -150,7 +150,6 @@
     <string name="filter_review_positive">مثبت</string>
     <string name="pref_install_delete_summary">فایل های APKs به طور پیش فرض حذف خواهند شد</string>
     <string name="exodus_view_report">مشاهده گزارش</string>
-    <string name="dialog_title_self_update">بروزرسانی جدید در دسترس</string>
     <string name="installer_status_failure_invalid">APK نامعتبر یا خراب است</string>
     <string name="device_miui_title">MIUI شناسایی شد!</string>
     <string name="installer_status_failure_conflict">بسته متناقض وجود دارد</string>

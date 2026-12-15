@@ -153,7 +153,6 @@
     <string name="onboarding_title_permissions">Autorizzazioni</string>
     <string name="onboarding_title_installer">Installatore</string>
     <string name="onboarding_permission_select">Aurora Store richiede le seguenti autorizzazioni</string>
-    <string name="dialog_title_self_update">Nuovo aggiornamento disponibile</string>
     <string name="device_miui_extra">Facoltativamente puoi scegliere l\'installatore nativo, ma in tal caso non sarà possibile installare APK in bundle (divisi).</string>
     <string name="device_miui_description">Si prega di disattivare le ottimizzazioni MIUI per consentire le installazioni, altrimenti è possibile scegliere installatore Root o Services.</string>
     <string name="device_miui_subtitle">L\'installatore di sessione non è in grado di installare app a causa delle ottimizzazioni MIUI.</string>
@@ -529,7 +528,6 @@
     <string name="toast_fav_install_failed">Impossibile recuperare i dettagli dell\'app</string>
     <string name="status_installing">Installazione</string>
     <string name="status_installed">Installata</string>
-    <string name="updates_self_desc">È disponibile una nuova versione di Aurora Store</string>
     <string name="pref_theme_style_light">Chiaro</string>
     <string name="pref_theme_style_dark">Scuro</string>
     <string name="pref_theme_style_system">Uguale al sistema</string>
@@ -630,7 +628,6 @@
     <string name="google_login_timeout">Google non ha risposto in tempo. Effettua nuovamente l\'accesso.</string>
     <string name="toast_spoof_import_invalid">Configurazione del dispositivo non valida, campi mancanti o non corretti</string>
     <string name="toast_spoof_device_invalid">La contraffazione del dispositivo attivo non è valida; si è tornati alle impostazioni predefinite</string>
-    <string name="updates_self_header">Autoaggiornamento</string>
     <string name="session_rejected">Google Play continua a rifiutare questa sessione. Se stai utilizzando una VPN, prova un altro server, quindi effettua nuovamente l\'accesso.</string>
     <string name="pref_ui_appearance">Aspetto</string>
     <string name="status_awaiting_install">In attesa di conferma</string>

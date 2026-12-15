@@ -122,7 +122,6 @@
     <string name="device_miui_title">U pikas MIUI!</string>
     <string name="device_miui_subtitle">Instaluesi i sesionit s’mund të instalojë aplikacione, për shkak Optimizimesh MIUI.</string>
     <string name="device_miui_description">Ju lutemi, çaktivizoni optimizimet MIUI, që të lejohen instalime, ndryshe mund të zgjidhni instalues Rrënjë ose Shërbimesh.</string>
-    <string name="dialog_title_self_update">Përditësim i ri i gatshëm</string>
     <string name="dialog_desc_native_split">S’mund të instaloni aplikacione të paketuara (të ndara) përmes Instaluesit të vetë pajisjes. Ndryshoni instaluesin tuaj në instalues Sesioni, Shërbimesh ose Rrënjë.</string>
     <string name="onboarding_permission_select">Aurora Store lyp lejet vijuese</string>
     <string name="onboarding_title_installer">Instalues</string>
@@ -511,8 +510,6 @@
     <string name="notification_channel_alerts">Gabime &amp; sinjalizime</string>
     <string name="notification_group_activity">Shkarkime &amp; përditësime</string>
     <string name="notification_group_alerts">Sinjalizime</string>
-    <string name="updates_self_header">Vetëpërditësim</string>
-    <string name="updates_self_desc">Ka gati një montim më të ri të Aurora Store-it</string>
     <string name="status_installing">Instalim</string>
     <plurals name="notification_installed_summary">
         <item quantity="one">%d aplikacion i instaluar</item>

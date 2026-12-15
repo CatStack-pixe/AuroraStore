@@ -65,7 +65,6 @@
     <string name="onboarding_title_permissions">Baimenak</string>
     <string name="onboarding_title_installer">Instalatzailea</string>
     <string name="onboarding_permission_select">Aukera Store-k honako baimenak behar ditu</string>
-    <string name="dialog_title_self_update">Eguneratze berria aurkitu da</string>
     <string name="device_miui_extra">Berezko instalatzailea ere aukera dezakezu, baina holan egiten baduzu, ezin izango dituzu zatitutako APK-ak instalatu. Zurea da erabakia.</string>
     <string name="device_miui_description">Mesedez desaktibatu MIUI-ren optimizazioak edo aukeratu root edo zerbitzu instalatzailea.</string>
     <string name="device_miui_title">Miui aurkitu da!</string>
@@ -478,8 +477,6 @@
     <string name="pref_notification_categories_desc">Doitu soinua eta garrantzia jakinarazpen mota bakoitzerako</string>
     <string name="pref_notification_disabled">Jakinarazpenak desaktibatuta daude</string>
     <string name="pref_notification_disabled_desc">Sakatu Aurora dendaren jakinarazpenak gaitzeko</string>
-    <string name="updates_self_header">Auto-eguneratzea</string>
-    <string name="updates_self_desc">Aurora dendaren bertsio berriagoa eskuragarri dago</string>
     <string name="updates_incompatible_header">Eguneratze bateraezinak</string>
     <string name="updates_incompatible_desc">Sistema-aplikazioen eguneratze hauek ezin dira instalatu sistema eragile honetan</string>
     <string name="updates_approval_header">Onarpena behar duten eguneraketak</string>

@@ -75,7 +75,6 @@
     <string name="pref_ui_similar_apps">समान और संबंधित ऐप्स</string>
     <string name="pref_install_mode_native">मूल इंस्टॉलर (अस्वीकृत)</string>
     <string name="pref_ui_layout_tab">तयशुदा टैब चुनें</string>
-    <string name="dialog_title_self_update">नया अपडेट उपलब्ध है</string>
     <string name="pref_ui_no_for_you_desc">होम स्क्रीन पर \'आपके लिए\' पृष्ठ प्रदर्शित करें</string>
     <string name="details_beta_delay">नामांकन में कुछ समय लग सकता है, आप स्थिति बाद में देख सकते हैं।</string>
     <string name="toast_clipboard_copied">क्लिपबोर्ड पर कॉपी किया गया</string>

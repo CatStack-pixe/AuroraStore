@@ -22,10 +22,6 @@ val lastCommitHash = providers.exec {
     commandLine("git", "rev-parse", "--short", "HEAD")
 }.standardOutput.asText.map { it.trim() }
 
-val lastCommitTimestamp = providers.exec {
-    commandLine("git", "log", "-1", "--format=%ct")
-}.standardOutput.asText.map { it.trim() }
-
 java {
     toolchain {
         languageVersion = JavaLanguageVersion.of(21)
@@ -70,8 +66,6 @@ configure<ApplicationExtension> {
 
         testInstrumentationRunner = "com.infinity.store.HiltInstrumentationTestRunner"
         testInstrumentationRunnerArguments["disableAnalytics"] = "true"
-
-        buildConfigField("long", "BUILD_TIMESTAMP", "${lastCommitTimestamp.get()}L")
 
         missingDimensionStrategy("device", "vanilla")
     }

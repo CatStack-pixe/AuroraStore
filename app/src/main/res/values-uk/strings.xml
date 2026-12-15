@@ -166,7 +166,6 @@
     <string name="onboarding_title_installer">Установлювач</string>
     <string name="onboarding_permission_select">Aurora Store потребує таких дозволів</string>
     <string name="dialog_desc_native_split">Ви не можете встановлювати пакетні (розділені) застосунки за допомогою нативного встановлювача. Змініть встановлювач на сеансовий, сервісний або Root.</string>
-    <string name="dialog_title_self_update">Доступне нове оновлення</string>
     <string name="device_miui_extra">Ви також можете вибрати власний установлювач, але тоді ви не зможете встановлювати розділені (split) APK, тому вибір за вами.</string>
     <string name="device_miui_description">Вимкніть оптимізації MIUI, щоб дозволити встановлення, інакше ви можете вибрати встановлювач Root або сервіси Aurora.</string>
     <string name="device_miui_subtitle">Установлювач Android не може встановлювати застосунки через оптимізації MIUI.</string>
@@ -515,8 +514,6 @@
     <string name="pref_notification_categories_desc">Налаштуйте звук і важливість для кожного типу сповіщень</string>
     <string name="pref_notification_disabled">Сповіщення вимкнено</string>
     <string name="pref_notification_disabled_desc">Натисніть, щоб увімкнути сповіщення для Aurora Store</string>
-    <string name="updates_self_header">Самооновлення</string>
-    <string name="updates_self_desc">Доступна новіша версія Aurora Store</string>
     <string name="status_installing">Встановлення</string>
     <string name="status_installed">Встановлено</string>
     <plurals name="notification_installed_summary">

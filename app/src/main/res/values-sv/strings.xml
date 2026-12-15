@@ -57,7 +57,6 @@
     <string name="onboarding_title_permissions">Behörigheter</string>
     <string name="onboarding_title_installer">Installationsprogrammet</string>
     <string name="onboarding_permission_select">Aurora-butiken kräver följande behörighet</string>
-    <string name="dialog_title_self_update">Ny uppdatering tillgänglig</string>
     <string name="device_miui_title">MIUI upptäcktes!</string>
     <string name="menu_terms">Villkor för användning</string>
     <string name="menu_license">Licens</string>
@@ -552,8 +551,6 @@
     <string name="app_lock_prompt_subtitle">Ange telefonens skärmlåsmönster, PIN-kod, lösenord eller fingeravtryck</string>
     <string name="pref_notification_progress_desc">Visa detaljerat förlopp när appar hämtas och uppdateras. När alternativet är avstängt håller en enda diskret avisering hämtningarna igång i bakgrunden.</string>
     <string name="pref_notification_categories_desc">Anpassa ljud och prioritet för varje typ av avisering</string>
-    <string name="updates_self_header">Självuppdatering</string>
-    <string name="updates_self_desc">En nyare version av Aurora Store är tillgänglig</string>
     <string name="status_installing">Installerar</string>
     <string name="status_installed">Installerad</string>
     <plurals name="notification_installed_summary">

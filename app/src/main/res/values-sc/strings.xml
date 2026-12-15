@@ -202,7 +202,6 @@
     <string name="device_miui_subtitle">S\'installadore de sessione non podet installare aplicatziones pro neghe de sas otimizatziones de MIUI.</string>
     <string name="device_miui_description">Inabìlita sas otimizatziones pro permìtere s\'installatzione, si nono podet isseberare s\'installadore de raighina o de sos servìtzios.</string>
     <string name="device_miui_extra">Si cheres podes isseberare s\'installadore nativu, ma tando no as a pòdere installare sos APK agrupados (partzidos).</string>
-    <string name="dialog_title_self_update">B\'at un\'agiornamentu nou disponìbile</string>
     <string name="dialog_desc_native_split">Non podes installare sas aplicatziones agrupadas (partzidas) cun s\'installadore nativu. Muda s\'installadore tuo a su de sessione, servìtzios o raighina.</string>
     <string name="notification_channel_alerts">Faddinas e avisos</string>
     <string name="notification_group_activity">Iscarrigamentos e agiornamentos</string>
@@ -339,8 +338,6 @@
     <string name="app_updater_service_notif_text">Abìlita s\'iscarrigamentu de sas aplicatziones in s\'isfundu</string>
     <string name="update_available">agiornamentu disponìbile</string>
     <string name="updates_available">agiornamentos disponìbiles</string>
-    <string name="updates_self_header">Agiornamentu de Aurora Store</string>
-    <string name="updates_self_desc">B\'at una versione prus noa de Aurora Store a disponimentu</string>
     <string name="updates_incompatible_header">Agiornamentos non cumpatìbiles</string>
     <string name="updates_incompatible_desc">Custos agiornamentos de aplicatziones de sistema non si podent installare in custu sistema operativu</string>
     <string name="updates_approval_header">Agiornamentos chi tenent bisòngiu de aprovatzione</string>

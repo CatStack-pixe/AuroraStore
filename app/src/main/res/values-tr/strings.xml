@@ -84,7 +84,6 @@
     <string name="onboarding_title_permissions">İzinler</string>
     <string name="onboarding_title_installer">Kurucu</string>
     <string name="onboarding_permission_select">Aurora Mağazası aşağıdaki izinleri gerektirir</string>
-    <string name="dialog_title_self_update">Yeni güncelleme var</string>
     <string name="device_miui_extra">İsteğe bağlı olarak Yerel kurucuyu seçebilirsiniz, ancak daha sonra paketlenmiş (bölünmüş) APK\'ları kuramazsınız, bu nedenle seçim sizin.</string>
     <string name="device_miui_description">Lütfen kurulumlara izin vermek için MIUI iyileştirmelerini devre dışı bırakın, ya da Kök veya Hizmetler kurucusunu seçebilirsiniz.</string>
     <string name="device_miui_subtitle">Oturum kurucu, MIUI iyileştirmeleri nedeniyle uygulamaları kuramıyor.</string>
@@ -478,8 +477,6 @@
     <string name="pref_notification_categories_desc">Her türde bildirim için ses ve önem ayarla</string>
     <string name="pref_notification_disabled">Bildirimler kapatıldı</string>
     <string name="pref_notification_disabled_desc">Aurora Store bildirimlerini etkinleştirmek için dokun</string>
-    <string name="updates_self_header">Öz güncelleme</string>
-    <string name="updates_self_desc">Aurora Store\'un yeni inşası kullanılabilir</string>
     <string name="updates_incompatible_header">Uyumsuz güncellemeler</string>
     <string name="updates_incompatible_desc">Bu sistem uygulaması güncellemeleri bu işletim sistemine kurulamaz</string>
     <string name="updates_approval_header">Güncellemeler onay gerektiriyor</string>

@@ -116,7 +116,6 @@
     <string name="onboarding_permission_select">Το Aurora Store απαιτεί τα ακόλουθα δικαιώματα</string>
     <string name="installer_service_available">Οι Υπηρεσίες Aurora είναι διαθέσιμες και έτοιμες για εγκατάσταση.</string>
     <string name="menu_terms">Όροι χρήσης</string>
-    <string name="dialog_title_self_update">Διατίθεται νέα ενημέρωση</string>
     <string name="onboarding_title_welcome">Καλώς ήρθατε</string>
     <string name="installer_status_failure_incompatible">Μη συμβατή εφαρμογή</string>
     <string name="installer_status_failure_conflict">Υπάρχει αντικρουόμενο πακέτο</string>
@@ -550,8 +549,6 @@
     <string name="toast_fav_install_enqueued">Εγκατάσταση %1$d εφαρμογών</string>
     <string name="toast_fav_install_none">Δεν χρειάζεται καμία εγκατάσταση</string>
     <string name="account_refreshing">Ανανέωση λογαριασμών…</string>
-    <string name="updates_self_header">Αυτόματη ενημέρωση</string>
-    <string name="updates_self_desc">Είναι διαθέσιμη μια νεότερη έκδοση του Aurora Store</string>
     <string name="updates_incompatible_header">Μη συμβατές ενημερώσεις</string>
     <string name="updates_incompatible_desc">Αυτές οι ενημερώσεις εφαρμογών συστήματος δεν μπορούν να εγκατασταθούν σε αυτό το λειτουργικό σύστημα</string>
     <string name="updates_approval_header">Ενημερώσεις που απαιτούν έγκριση</string>

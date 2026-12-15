@@ -63,7 +63,6 @@
     <string name="onboarding_title_permissions">Engedélyek</string>
     <string name="onboarding_title_installer">Telepítő</string>
     <string name="onboarding_permission_select">Az Aurora Store-nak a következő engedélyek szükségesek</string>
-    <string name="dialog_title_self_update">Új frissítés érhető el</string>
     <string name="device_miui_extra">Esetlegesen választhatja a natív telepítőt is, viszont így nem fog tudni kötegelt (osztott) APK-kat telepíteni, a választás az Öné.</string>
     <string name="device_miui_description">Tiltsa le a MIUI optimalizálást a telepítések engedélyezéséhez, vagy válassza a Root vagy Szolgáltatások telepítési módot.</string>
     <string name="device_miui_subtitle">A munkemenet-alapú telepítő nem képes alkalmazásokat telepíteni a MIUI optimalizációi miatt.</string>
@@ -515,8 +514,6 @@
     <string name="pref_notification_categories_desc">Az egyes értesítéstípusok hangjának és fontosságának beállítása</string>
     <string name="pref_notification_disabled">Az értesítések ki vannak kapcsolva</string>
     <string name="pref_notification_disabled_desc">Koppintson az Aurora Store értesítéseinek engedélyezéséhez</string>
-    <string name="updates_self_header">Önfrissítés</string>
-    <string name="updates_self_desc">Újabb Aurora Store-verzió érhető el</string>
     <string name="status_installing">Telepítés</string>
     <string name="status_installed">Telepítve</string>
     <plurals name="notification_installed_summary">

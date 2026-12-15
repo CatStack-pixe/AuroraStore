@@ -91,7 +91,6 @@
     <string name="device_miui_title">Zaznan je MIUI!</string>
     <string name="device_miui_subtitle">Nameščanje s sejo ne more namestiti aplikacij zaradi optimizacij MIUI.</string>
     <string name="device_miui_extra">Izberete lahko izvorni namestitveni program, vendar s tem ne morete namestiti svežnjev (razdeljenih) APK-jev. Izbira je vaša.</string>
-    <string name="dialog_title_self_update">Nove posodobitve so na voljo</string>
     <string name="action_export">Izvozi</string>
     <string name="action_close">Zapri</string>
     <string name="account_google">Google</string>

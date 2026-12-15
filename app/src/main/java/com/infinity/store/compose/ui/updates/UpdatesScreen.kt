@@ -50,7 +50,7 @@ fun UpdatesScreen(
     val installing by viewModel.installing.collectAsStateWithLifecycle()
 
     val updateMap = remember(updates, downloads, installing) {
-        updates?.associateWith { update ->
+        updates?.filterNot { it.isSelfUpdate(context) }?.associateWith { update ->
             downloads.find {
                 it.packageName == update.packageName &&
                     it.versionCode == update.versionCode
@@ -65,21 +65,19 @@ fun UpdatesScreen(
     }
 
     val groupedUpdates = remember(updateMap) {
-        val self = mutableListOf<Map.Entry<Update, Download?>>()
         val main = mutableListOf<Map.Entry<Update, Download?>>()
         val approval = mutableListOf<Map.Entry<Update, Download?>>()
         val incompatible = mutableListOf<Map.Entry<Update, Download?>>()
         updateMap?.entries?.forEach { entry ->
             when {
-                entry.key.isSelfUpdate(context) -> self += entry
                 entry.key.isIncompatible -> incompatible += entry
                 entry.key.requiresOwnershipTransfer(context) -> approval += entry
                 else -> main += entry
             }
         }
-        listOf(self.toList(), main.toList(), approval.toList(), incompatible.toList())
+        listOf(main.toList(), approval.toList(), incompatible.toList())
     }
-    val (selfEntries, mainEntries, approvalEntries, incompatibleEntries) = groupedUpdates
+    val (mainEntries, approvalEntries, incompatibleEntries) = groupedUpdates
 
     val mainAnyActive = mainEntries.any { it.value.isActive() }
     val approvalAnyActive = approvalEntries.any { it.value.isActive() }
@@ -117,30 +115,6 @@ fun UpdatesScreen(
                 LazyColumn(
                     modifier = Modifier.fillMaxSize()
                 ) {
-                    if (selfEntries.isNotEmpty()) {
-                        item(key = "header_self") {
-                            SectionHeader(
-                                title = stringResource(R.string.updates_self_header),
-                                subtitle = stringResource(R.string.updates_self_desc)
-                            )
-                        }
-                        items(
-                            items = selfEntries,
-                            key = { "self-${it.key.packageName}" }
-                        ) { (update, download) ->
-                            AppUpdateItem(
-                                update = update,
-                                download = download,
-                                isChecking = update.packageName in checkingPackages,
-                                // Served from the Aurora OSS feed, not Play — there is
-                                // no app details page to open.
-                                onClick = {},
-                                onUpdate = { onRequestUpdate(update) },
-                                onCancel = { onCancelUpdate(update.packageName) }
-                            )
-                        }
-                    }
-
                     if (mainEntries.isNotEmpty()) {
                         item(key = "header_main") {
                             val title = "${mainEntries.size} " + stringResource(
