@@ -1,0 +1,4 @@
+Aurora Store 1.0.0 (1) — 2026-12-15
+- Independent Android identity and release signing.
+- Grayscale launcher icon and a single launcher entry.
+- Improved download recovery, cancellation and account isolation.

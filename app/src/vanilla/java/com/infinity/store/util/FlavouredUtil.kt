@@ -1,0 +1,16 @@
+/*
+ * SPDX-FileCopyrightText: 2026 Aurora OSS
+ * SPDX-License-Identifier: GPL-3.0-or-later
+ */
+
+package com.infinity.store.util
+
+import android.content.Context
+import com.infinity.store.Constants
+
+object FlavouredUtil : IFlavouredUtil {
+
+    override val defaultDispensers = setOf(Constants.URL_DISPENSER)
+
+    override fun promptMicroGInstall(context: Context): Boolean = false
+}

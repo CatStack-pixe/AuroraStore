@@ -63,3 +63,4 @@ signing.properties
 *.pfx
 *.idsig
 *.pem
+!app/src/main/res/raw/google_roots_ca.pem
