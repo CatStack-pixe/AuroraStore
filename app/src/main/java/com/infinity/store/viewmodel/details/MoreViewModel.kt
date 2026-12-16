@@ -9,6 +9,7 @@ package com.infinity.store.viewmodel.details
 import android.util.Log
 import androidx.lifecycle.ViewModel
 import androidx.lifecycle.viewModelScope
+import com.infinity.store.data.network.storeItemFields
 import com.infinity.store.extensions.TAG
 import com.aurora.gplayapi.PlayClient
 import com.aurora.gplayapi.PlayException
@@ -45,7 +46,7 @@ class MoreViewModel @AssistedInject constructor(
     private fun fetchDependencies() {
         viewModelScope.launch(Dispatchers.IO) {
             try {
-                _dependentApps.value = playClient.apps.details(dependencies)
+                _dependentApps.value = playClient.apps.details(dependencies, fields = storeItemFields)
             } catch (exception: PlayException.Unauthorized) {
                 Log.w(TAG, "Dependencies fetch returned ${exception.code}, redirecting to Splash")
                 AuroraApp.events.send(AuthEvent.SessionExpired())

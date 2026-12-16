@@ -13,6 +13,7 @@ import androidx.core.content.getSystemService
 import androidx.hilt.work.HiltWorker
 import androidx.work.ForegroundInfo
 import androidx.work.WorkerParameters
+import com.infinity.store.data.network.storeItemFields
 import com.infinity.store.extensions.TAG
 import com.infinity.store.extensions.isGrapheneOS
 import com.infinity.store.extensions.isHyperOS
@@ -239,6 +240,7 @@ class UpdateWorker @AssistedInject constructor(
 
             val updates = playClient.apps.details(
                 filteredPackages,
+                fields = storeItemFields,
                 installed = installedApps(filteredPackages)
             )
                 .filter { it.displayName.isNotEmpty() }

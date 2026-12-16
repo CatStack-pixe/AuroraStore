@@ -12,6 +12,7 @@ import android.content.Intent
 import android.content.pm.PackageInstaller.EXTRA_UNARCHIVE_PACKAGE_NAME
 import android.util.Log
 import androidx.core.content.getSystemService
+import com.infinity.store.data.network.storeItemFields
 import com.infinity.store.extensions.TAG
 import com.infinity.store.extensions.isVAndAbove
 import com.aurora.gplayapi.PlayClient
@@ -53,7 +54,7 @@ class UnarchivePackageReceiver : BroadcastReceiver() {
                     return@launch
                 }
 
-                val app = playClient.apps.details(packageName)
+                val app = playClient.apps.details(packageName, fields = storeItemFields)
                 downloadHelper.enqueueApp(app)
             }
         }

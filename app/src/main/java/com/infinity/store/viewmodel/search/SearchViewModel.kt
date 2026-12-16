@@ -13,6 +13,7 @@ import androidx.lifecycle.viewModelScope
 import androidx.paging.PagingData
 import androidx.paging.cachedIn
 import androidx.paging.filter
+import com.infinity.store.data.network.storeItemFields
 import com.infinity.store.extensions.TAG
 import com.infinity.store.extensions.requiresGMS
 import com.aurora.gplayapi.PlayClient
@@ -105,7 +106,7 @@ class SearchViewModel @Inject constructor(
     private suspend fun appForPackageName(query: String): App? {
         if (!PACKAGE_NAME.matches(query)) return null
         return try {
-            playClient.apps.details(query)
+            playClient.apps.details(query, fields = storeItemFields)
         } catch (exception: PlayException.Unauthorized) {
             throw exception
         } catch (exception: Exception) {
