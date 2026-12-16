@@ -13,6 +13,7 @@ import androidx.lifecycle.ViewModel
 import androidx.lifecycle.viewModelScope
 import androidx.paging.PagingData
 import androidx.paging.cachedIn
+import com.infinity.store.data.network.storeItemFields
 import com.infinity.store.extensions.TAG
 import com.aurora.gplayapi.PlayClient
 import com.aurora.gplayapi.session.Capability
@@ -151,7 +152,7 @@ class FavouriteViewModel @Inject constructor(
             try {
                 val packageNames = favouriteDao.favourites().first().map { it.packageName }
                 val canDownload = playClient.supports(Capability.DOWNLOAD)
-                val installable = playClient.apps.details(packageNames).filter { app ->
+                val installable = playClient.apps.details(packageNames, fields = storeItemFields).filter { app ->
                     val needsInstall = !PackageUtil.isInstalled(context, app.packageName) ||
                         PackageUtil.isUpdatable(context, app.packageName, app.versionCode)
                     val acquirable = app.isFree || canDownload

@@ -12,6 +12,7 @@ import androidx.core.content.pm.PackageInfoCompat
 import androidx.lifecycle.ViewModel
 import androidx.lifecycle.viewModelScope
 import com.infinity.store.Constants
+import com.infinity.store.data.network.storeItemFields
 import com.infinity.store.extensions.TAG
 import com.infinity.store.extensions.requiresGMS
 import com.infinity.store.extensions.toast
@@ -235,7 +236,7 @@ class AppDetailsViewModel @Inject constructor(
         viewModelScope.launch(Dispatchers.IO) {
             try {
                 _testingProgramSubscribed.value = null
-                _app.value = playClient.apps.details(packageName).copy(
+                _app.value = playClient.apps.details(packageName, fields = storeItemFields).copy(
                     isInstalled = PackageUtil.isInstalled(context, packageName)
                 )
                 val existingDownload = downloadHelper.getDownload(packageName)
