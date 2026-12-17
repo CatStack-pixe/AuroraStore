@@ -1,4 +1,12 @@
-# Aurora Store
+<h1 align="center">Aurora Store</h1>
+
+<p align="center">
+  <a href="https://github.com/CatStack-pixe/AuroraStore/releases"><img src="https://img.shields.io/github/downloads/CatStack-pixe/AuroraStore/total?style=flat-square&label=downloads" alt="Downloads"></a>
+  <a href="https://github.com/CatStack-pixe/AuroraStore/releases/latest"><img src="https://img.shields.io/github/v/release/CatStack-pixe/AuroraStore?display_name=tag&style=flat-square&label=latest%20release" alt="Latest release"></a>
+  <a href="https://github.com/CatStack-pixe/AuroraStore/actions/workflows/release.yml"><img src="https://img.shields.io/github/actions/workflow/status/CatStack-pixe/AuroraStore/release.yml?branch=main&style=flat-square&label=build" alt="Release build"></a>
+  <a href="https://github.com/CatStack-pixe/AuroraStore/blob/main/LICENSE"><img src="https://img.shields.io/badge/license-GPL--3.0--or--later-blue?style=flat-square" alt="License"></a>
+</p>
+
 
 Aurora Store is an independent Android client for searching Google Play, downloading apps and managing updates. This distribution uses the application ID `com.infinity.store`.
 
