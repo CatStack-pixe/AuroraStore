@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="./app/src/main/res/mipmap-xxxhdpi/ic_launcher.png" alt="Aurora Store" width="160">
+</p>
+
 <h1 align="center">Aurora Store</h1>
 
 <p align="center">
@@ -23,6 +27,8 @@ Check it with `apksigner verify --print-certs`. The APK file checksum changes wi
 ## Build
 
 Use JDK 21 and Android SDK 37 with the included Gradle wrapper.
+
+Builds append the first seven characters of the Git commit to the version name, for example `1.0.1-abcdef0`. Update the base version and increment `versionCode` in `app/build.gradle.kts` for each release.
 
 ```sh
 ./gradlew :app:testVanillaDebugUnitTest :app:assembleVanillaRelease
