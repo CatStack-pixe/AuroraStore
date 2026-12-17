@@ -19,8 +19,8 @@ plugins {
 }
 
 val lastCommitHash = providers.exec {
-    commandLine("git", "rev-parse", "--short", "HEAD")
-}.standardOutput.asText.map { it.trim() }
+    commandLine("git", "rev-parse", "HEAD")
+}.standardOutput.asText.map { it.trim().take(7) }
 
 java {
     toolchain {
@@ -62,7 +62,7 @@ configure<ApplicationExtension> {
         }
 
         versionCode = 2
-        versionName = "1.0.1"
+        versionName = "1.0.1-${lastCommitHash.get()}"
 
         testInstrumentationRunner = "com.infinity.store.HiltInstrumentationTestRunner"
         testInstrumentationRunnerArguments["disableAnalytics"] = "true"
@@ -101,7 +101,6 @@ configure<ApplicationExtension> {
         register("nightly") {
             initWith(getByName("release"))
             applicationIdSuffix = ".nightly"
-            versionNameSuffix = "-${lastCommitHash.get()}"
         }
 
         debug {
@@ -110,10 +109,6 @@ configure<ApplicationExtension> {
             isDebuggable = false
         }
     }
-
-    // Package the same branding in both builds without sharing debug code or dependencies.
-    sourceSets.getByName("release").res.srcDir("branding/res")
-    sourceSets.getByName("debug").res.srcDir("branding/res")
 
     flavorDimensions += "device"
 
